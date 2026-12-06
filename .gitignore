@@ -4,3 +4,5 @@ logs/
 examples/
 npm-debug.log*
 .DS_Store
+data/*
+!data/.gitkeep

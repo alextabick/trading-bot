@@ -1,12 +1,14 @@
 {
   "name": "trading-bot",
-  "version": "1.0.0",
-  "description": "ETH/DAI Uniswap V2 trading bot with dry-run support",
+  "version": "1.1.0",
+  "description": "ETH/DAI Uniswap V2 trading bot with learn (paper) and live modes",
   "engines": {
     "node": ">=18"
   },
   "main": "index.js",
   "scripts": {
+    "learn": "MODE=learn node index.js",
+    "learn:reset": "MODE=learn RESET_PAPER=true node index.js",
     "start": "node index.js",
     "test": "node --test test.js"
   },
