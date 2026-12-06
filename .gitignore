@@ -1,9 +1,6 @@
-npm_modules
-npm_modules/*
-node_modules
-node_modules/*
+node_modules/
 .env
-logs/*
-logs
-examples/*
-examples
+logs/
+examples/
+npm-debug.log*
+.DS_Store
